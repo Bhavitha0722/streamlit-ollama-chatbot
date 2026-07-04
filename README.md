@@ -1,4 +1,4 @@
-# AI School of India — Video 1 Bonus Project
+# 🤖 Generative AI Chatbot with Ollama & Streamlit
 
 ## Project
 Build a ChatGPT-like chatbot using Python, Streamlit and Ollama.
